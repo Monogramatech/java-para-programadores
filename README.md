@@ -31,3 +31,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 2.1 P3](aula-2.1-parte-3/) | Métodos e static em Java: por que o main não compila |  |
 | [Aula 2.2 P1](aula-2.2-parte-1/) | Modificadores de acesso em Java: private e pacote |  |
 | [Aula 2.2 P2](aula-2.2-parte-2/) | Getter e setter em Java: quais criar e por quê |  |
+| [Aula 2.3 P1](aula-2.3-parte-1/) | Herança em Java: extends e super sem copiar código | [assistir](https://youtu.be/yooWcjbIvyc) |
