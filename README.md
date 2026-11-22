@@ -18,3 +18,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 1.1 P3](aula-1.1-parte-3/) | var no Java: o tipo continua fixo |  |
 | [Aula 1.2 P1](aula-1.2-parte-1/) | Operadores em Java: por que 7 / 2 dá 3 |  |
 | [Aula 1.2 P2](aula-1.2-parte-2/) | Casting em Java: por que (int) 9.7 dá 9 |  |
+| [Aula 1.2 P3](aula-1.2-parte-3/) | Wrappers e autoboxing em Java: Integer, equals e null |  |
