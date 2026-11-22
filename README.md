@@ -14,3 +14,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 0.3 P2](aula-0.3-parte-2/) | Maven para iniciantes: pom.xml, mvn compile e mvn package |  |
 | [Aula 0.3 P3](aula-0.3-parte-3/) | Pacotes em Java: package, pastas e o nome completo |  |
 | [Aula 1.1 P1](aula-1.1-parte-1/) | Tipagem estática em Java: o erro antes de rodar |  |
+| [Aula 1.1 P2](aula-1.1-parte-2/) | Os 8 tipos primitivos do Java e o estouro do int |  |
