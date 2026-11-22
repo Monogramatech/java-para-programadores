@@ -6,29 +6,29 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 
 | Parte | Título | Vídeo |
 | --- | --- | --- |
-| [Aula 0.1 P1](aula-0.1-parte-1/) | Como o Java funciona: javac, bytecode e JVM |  |
-| [Aula 0.1 P2](aula-0.1-parte-2/) | JDK, JRE e JVM: qual a diferença e qual Java instalar |  |
-| [Aula 0.2 P1](aula-0.2-parte-1/) | Hello World em Java, linha por linha: public static void main |  |
-| [Aula 0.2 P2](aula-0.2-parte-2/) | Java 25: void main() sem classe, args e java Arquivo.java |  |
-| [Aula 0.3 P1](aula-0.3-parte-1/) | Como depurar Java no VS Code: breakpoint, F5, F10 e F11 |  |
-| [Aula 0.3 P2](aula-0.3-parte-2/) | Maven para iniciantes: pom.xml, mvn compile e mvn package |  |
-| [Aula 0.3 P3](aula-0.3-parte-3/) | Pacotes em Java: package, pastas e o nome completo |  |
-| [Aula 1.1 P1](aula-1.1-parte-1/) | Tipagem estática em Java: o erro antes de rodar |  |
-| [Aula 1.1 P2](aula-1.1-parte-2/) | Os 8 tipos primitivos do Java e o estouro do int |  |
-| [Aula 1.1 P3](aula-1.1-parte-3/) | var no Java: o tipo continua fixo |  |
-| [Aula 1.2 P1](aula-1.2-parte-1/) | Operadores em Java: por que 7 / 2 dá 3 |  |
-| [Aula 1.2 P2](aula-1.2-parte-2/) | Casting em Java: por que (int) 9.7 dá 9 |  |
-| [Aula 1.2 P3](aula-1.2-parte-3/) | Wrappers e autoboxing em Java: Integer, equals e null |  |
-| [Aula 1.3 P1](aula-1.3-parte-1/) | if, operadores lógicos, curto-circuito e ternário |  |
-| [Aula 1.3 P2](aula-1.3-parte-2/) | switch em Java: fall through e switch expression |  |
-| [Aula 1.4 P1](aula-1.4-parte-1/) | for, while e do-while em Java: o escopo do laço |  |
-| [Aula 1.4 P2](aula-1.4-parte-2/) | for-each em Java: arrays, listas e a cópia do laço |  |
-| [Aula 1.5 P1](aula-1.5-parte-1/) | Arrays em Java: tamanho fixo, valores padrão e length |  |
-| [Aula 1.5 P2](aula-1.5-parte-2/) | String em Java é imutável: toUpperCase e StringBuilder |  |
-| [Aula 1.5 P3](aula-1.5-parte-3/) | String em Java: == ou equals? O String Pool explicado |  |
-| [Aula 2.1 P1](aula-2.1-parte-1/) | Classe e objeto em Java: pilha, heap e referência |  |
-| [Aula 2.1 P2](aula-2.1-parte-2/) | Construtor e this em Java: por que o campo fica null |  |
-| [Aula 2.1 P3](aula-2.1-parte-3/) | Métodos e static em Java: por que o main não compila |  |
-| [Aula 2.2 P1](aula-2.2-parte-1/) | Modificadores de acesso em Java: private e pacote |  |
-| [Aula 2.2 P2](aula-2.2-parte-2/) | Getter e setter em Java: quais criar e por quê |  |
+| [Aula 0.1 P1](aula-0.1-parte-1/) | Como o Java funciona: javac, bytecode e JVM | [assistir](https://youtu.be/uHcK90mhBMI) |
+| [Aula 0.1 P2](aula-0.1-parte-2/) | JDK, JRE e JVM: qual a diferença e qual Java instalar | [assistir](https://youtu.be/mFdwzSFlPIw) |
+| [Aula 0.2 P1](aula-0.2-parte-1/) | Hello World em Java: public static void main | [assistir](https://youtu.be/rPNIHZ8xNRY) |
+| [Aula 0.2 P2](aula-0.2-parte-2/) | Java 25: void main() sem classe, args e java Main.java | [assistir](https://youtu.be/lkitHuMYe-s) |
+| [Aula 0.3 P1](aula-0.3-parte-1/) | Como depurar Java no VS Code: breakpoint, F5, F10, F11 | [assistir](https://youtu.be/LFYKzkXJAkE) |
+| [Aula 0.3 P2](aula-0.3-parte-2/) | Maven para iniciantes: pom.xml, mvn compile e package | [assistir](https://youtu.be/Krs3i79Ys_w) |
+| [Aula 0.3 P3](aula-0.3-parte-3/) | Pacotes em Java: package, pastas e o nome completo | [assistir](https://youtu.be/95KtWXeL-ho) |
+| [Aula 1.1 P1](aula-1.1-parte-1/) | Tipagem estática em Java: o erro antes de rodar | [assistir](https://youtu.be/KxLxymn6Utw) |
+| [Aula 1.1 P2](aula-1.1-parte-2/) | Os 8 tipos primitivos do Java e o estouro do int | [assistir](https://youtu.be/fBCN_eDtREc) |
+| [Aula 1.1 P3](aula-1.1-parte-3/) | var no Java: o tipo continua fixo | [assistir](https://youtu.be/MCVaox3sPPw) |
+| [Aula 1.2 P1](aula-1.2-parte-1/) | Operadores em Java: por que 7 / 2 dá 3 | [assistir](https://youtu.be/-z86RCqbNUc) |
+| [Aula 1.2 P2](aula-1.2-parte-2/) | Casting em Java: por que (int) 9.7 dá 9 | [assistir](https://youtu.be/m4ZCD35EcHg) |
+| [Aula 1.2 P3](aula-1.2-parte-3/) | Wrappers e autoboxing em Java: Integer, equals e null | [assistir](https://youtu.be/Z_RmFmAo0SU) |
+| [Aula 1.3 P1](aula-1.3-parte-1/) | if, operadores lógicos, curto-circuito e ternário | [assistir](https://youtu.be/7mpSd569Piw) |
+| [Aula 1.3 P2](aula-1.3-parte-2/) | switch em Java: fall through e switch expression | [assistir](https://youtu.be/QpuFBqXr79c) |
+| [Aula 1.4 P1](aula-1.4-parte-1/) | for, while e do-while em Java: o escopo do laço | [assistir](https://youtu.be/bqb8uP8oUL0) |
+| [Aula 1.4 P2](aula-1.4-parte-2/) | for-each em Java: arrays, listas e a cópia do laço | [assistir](https://youtu.be/DEeD2k-mweQ) |
+| [Aula 1.5 P1](aula-1.5-parte-1/) | Arrays em Java: tamanho fixo, valores padrão e length | [assistir](https://youtu.be/ut4jvRHwJDo) |
+| [Aula 1.5 P2](aula-1.5-parte-2/) | String em Java é imutável: toUpperCase e StringBuilder | [assistir](https://youtu.be/caMCWOWmu4o) |
+| [Aula 1.5 P3](aula-1.5-parte-3/) | String em Java: == ou equals? O String Pool explicado | [assistir](https://youtu.be/vEA61CIP1KQ) |
+| [Aula 2.1 P1](aula-2.1-parte-1/) | Classe e objeto em Java: pilha, heap e referência | [assistir](https://youtu.be/UlCR_tcyHtc) |
+| [Aula 2.1 P2](aula-2.1-parte-2/) | Construtor e this em Java: por que o campo fica null | [assistir](https://youtu.be/deCcOqDlhJs) |
+| [Aula 2.1 P3](aula-2.1-parte-3/) | Métodos e static em Java: por que o main não compila | [assistir](https://youtu.be/9Fd3dDAZiX0) |
+| [Aula 2.2 P1](aula-2.2-parte-1/) | Modificadores de acesso em Java: private e pacote | [assistir](https://youtu.be/oWatJGYsMvg) |
+| [Aula 2.2 P2](aula-2.2-parte-2/) | Getter e setter em Java: quais criar e por quê | [assistir](https://youtu.be/uE4HxBJ6NyM) |
 | [Aula 2.3 P1](aula-2.3-parte-1/) | Herança em Java: extends e super sem copiar código | [assistir](https://youtu.be/yooWcjbIvyc) |
