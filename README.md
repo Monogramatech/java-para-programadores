@@ -1,0 +1,9 @@
+# Java para Programadores
+
+O código das aulas do curso "Java para Programadores", do canal Monograma, e as respostas dos exercícios. Todos os programas foram rodados com o JDK 25.
+
+Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
+
+| Parte | Título | Vídeo |
+| --- | --- | --- |
+| [Aula 0.1 P1](aula-0.1-parte-1/) | Como o Java funciona: javac, bytecode e JVM |  |
