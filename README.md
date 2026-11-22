@@ -28,3 +28,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 1.5 P3](aula-1.5-parte-3/) | String em Java: == ou equals? O String Pool explicado |  |
 | [Aula 2.1 P1](aula-2.1-parte-1/) | Classe e objeto em Java: pilha, heap e referência |  |
 | [Aula 2.1 P2](aula-2.1-parte-2/) | Construtor e this em Java: por que o campo fica null |  |
+| [Aula 2.1 P3](aula-2.1-parte-3/) | Métodos e static em Java: por que o main não compila |  |
