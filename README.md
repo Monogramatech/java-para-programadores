@@ -10,3 +10,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 0.1 P2](aula-0.1-parte-2/) | JDK, JRE e JVM: qual a diferença e qual Java instalar |  |
 | [Aula 0.2 P1](aula-0.2-parte-1/) | Hello World em Java, linha por linha: public static void main |  |
 | [Aula 0.2 P2](aula-0.2-parte-2/) | Java 25: void main() sem classe, args e java Arquivo.java |  |
+| [Aula 0.3 P1](aula-0.3-parte-1/) | Como depurar Java no VS Code: breakpoint, F5, F10 e F11 |  |
