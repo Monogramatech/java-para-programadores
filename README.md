@@ -7,3 +7,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | Parte | Título | Vídeo |
 | --- | --- | --- |
 | [Aula 0.1 P1](aula-0.1-parte-1/) | Como o Java funciona: javac, bytecode e JVM |  |
+| [Aula 0.1 P2](aula-0.1-parte-2/) | JDK, JRE e JVM: qual a diferença e qual Java instalar |  |
