@@ -12,3 +12,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 0.2 P2](aula-0.2-parte-2/) | Java 25: void main() sem classe, args e java Arquivo.java |  |
 | [Aula 0.3 P1](aula-0.3-parte-1/) | Como depurar Java no VS Code: breakpoint, F5, F10 e F11 |  |
 | [Aula 0.3 P2](aula-0.3-parte-2/) | Maven para iniciantes: pom.xml, mvn compile e mvn package |  |
+| [Aula 0.3 P3](aula-0.3-parte-3/) | Pacotes em Java: package, pastas e o nome completo |  |
