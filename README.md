@@ -26,3 +26,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 1.5 P1](aula-1.5-parte-1/) | Arrays em Java: tamanho fixo, valores padrão e length |  |
 | [Aula 1.5 P2](aula-1.5-parte-2/) | String em Java é imutável: toUpperCase e StringBuilder |  |
 | [Aula 1.5 P3](aula-1.5-parte-3/) | String em Java: == ou equals? O String Pool explicado |  |
+| [Aula 2.1 P1](aula-2.1-parte-1/) | Classe e objeto em Java: pilha, heap e referência |  |
