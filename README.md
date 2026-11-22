@@ -9,3 +9,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 0.1 P1](aula-0.1-parte-1/) | Como o Java funciona: javac, bytecode e JVM |  |
 | [Aula 0.1 P2](aula-0.1-parte-2/) | JDK, JRE e JVM: qual a diferença e qual Java instalar |  |
 | [Aula 0.2 P1](aula-0.2-parte-1/) | Hello World em Java, linha por linha: public static void main |  |
+| [Aula 0.2 P2](aula-0.2-parte-2/) | Java 25: void main() sem classe, args e java Arquivo.java |  |
