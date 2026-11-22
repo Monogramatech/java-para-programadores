@@ -24,3 +24,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 1.4 P1](aula-1.4-parte-1/) | for, while e do-while em Java: o escopo do laço |  |
 | [Aula 1.4 P2](aula-1.4-parte-2/) | for-each em Java: arrays, listas e a cópia do laço |  |
 | [Aula 1.5 P1](aula-1.5-parte-1/) | Arrays em Java: tamanho fixo, valores padrão e length |  |
+| [Aula 1.5 P2](aula-1.5-parte-2/) | String em Java é imutável: toUpperCase e StringBuilder |  |
