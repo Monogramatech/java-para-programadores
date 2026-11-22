@@ -29,3 +29,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 2.1 P1](aula-2.1-parte-1/) | Classe e objeto em Java: pilha, heap e referência |  |
 | [Aula 2.1 P2](aula-2.1-parte-2/) | Construtor e this em Java: por que o campo fica null |  |
 | [Aula 2.1 P3](aula-2.1-parte-3/) | Métodos e static em Java: por que o main não compila |  |
+| [Aula 2.2 P1](aula-2.2-parte-1/) | Modificadores de acesso em Java: private e pacote |  |
