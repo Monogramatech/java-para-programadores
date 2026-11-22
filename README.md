@@ -13,3 +13,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 0.3 P1](aula-0.3-parte-1/) | Como depurar Java no VS Code: breakpoint, F5, F10 e F11 |  |
 | [Aula 0.3 P2](aula-0.3-parte-2/) | Maven para iniciantes: pom.xml, mvn compile e mvn package |  |
 | [Aula 0.3 P3](aula-0.3-parte-3/) | Pacotes em Java: package, pastas e o nome completo |  |
+| [Aula 1.1 P1](aula-1.1-parte-1/) | Tipagem estática em Java: o erro antes de rodar |  |
