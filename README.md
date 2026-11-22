@@ -21,3 +21,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 1.2 P3](aula-1.2-parte-3/) | Wrappers e autoboxing em Java: Integer, equals e null |  |
 | [Aula 1.3 P1](aula-1.3-parte-1/) | if, operadores lógicos, curto-circuito e ternário |  |
 | [Aula 1.3 P2](aula-1.3-parte-2/) | switch em Java: fall through e switch expression |  |
+| [Aula 1.4 P1](aula-1.4-parte-1/) | for, while e do-while em Java: o escopo do laço |  |
