@@ -32,3 +32,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 2.2 P1](aula-2.2-parte-1/) | Modificadores de acesso em Java: private e pacote | [assistir](https://youtu.be/oWatJGYsMvg) |
 | [Aula 2.2 P2](aula-2.2-parte-2/) | Getter e setter em Java: quais criar e por quê | [assistir](https://youtu.be/uE4HxBJ6NyM) |
 | [Aula 2.3 P1](aula-2.3-parte-1/) | Herança em Java: extends e super sem copiar código | [assistir](https://youtu.be/yooWcjbIvyc) |
+| [Aula 2.3 P2](aula-2.3-parte-2/) | Polimorfismo em Java: @Override e o método que roda | [assistir](https://youtu.be/AIDqKl4ucJo) |
