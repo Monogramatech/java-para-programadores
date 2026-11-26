@@ -35,3 +35,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 2.3 P2](aula-2.3-parte-2/) | Polimorfismo em Java: @Override e o método que roda | [assistir](https://youtu.be/AIDqKl4ucJo) |
 | [Aula 2.3 P3](aula-2.3-parte-3/) | toString, equals e hashCode em Java: a classe Object | [assistir](https://youtu.be/h4M9po0-8bI) |
 | [Aula 2.4 P1](aula-2.4-parte-1/) | Interfaces em Java: o contrato e o implements | [assistir](https://youtu.be/BMPgjpBC1h8) |
+| [Aula 2.4 P2](aula-2.4-parte-2/) | Classe abstrata em Java: abstract ou interface? | [assistir](https://youtu.be/O7jJfn-Z2cc) |
