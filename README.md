@@ -40,3 +40,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 2.5 P2](aula-2.5-parte-2/) | Enum em Java: valores fixos que o compilador confere | [assistir](https://youtu.be/HIlz-jFYd_0) |
 | [Aula 2.6 P1](aula-2.6-parte-1/) | Record em Java: uma classe de dados em uma linha | [assistir](https://youtu.be/lIPKjFyiwDk) |
 | [Aula 2.6 P2](aula-2.6-parte-2/) | Classes aninhadas em Java: static, interna e anônima | [assistir](https://youtu.be/4EMSn3ButKg) |
+| [Aula 2.6 P3](aula-2.6-parte-3/) | Pattern matching e sealed em Java: switch sem default | [assistir](https://youtu.be/6-qOzTfdwAI) |

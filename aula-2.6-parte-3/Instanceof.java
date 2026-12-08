@@ -1,0 +1,18 @@
+public class Instanceof {
+    static double area(Forma f) {
+        // tela:Instanceof
+        if (f instanceof Circulo c) {
+            return Math.PI * c.raio() * c.raio();
+        }
+        // tela:fim
+        return ((Quadrado) f).lado() * ((Quadrado) f).lado();
+    }
+
+    public static void main(String[] args) {
+        System.out.println(area(new Circulo(1)));
+    }
+}
+
+sealed interface Forma permits Circulo, Quadrado {}
+record Circulo(double raio) implements Forma {}
+record Quadrado(double lado) implements Forma {}
