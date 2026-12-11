@@ -43,3 +43,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 2.6 P3](aula-2.6-parte-3/) | Pattern matching e sealed em Java: switch sem default | [assistir](https://youtu.be/6-qOzTfdwAI) |
 | [Aula 2.7 P1](aula-2.7-parte-1/) | Import em Java: pacotes, asterisco e nomes iguais | [assistir](https://youtu.be/i9BdYFI6K9U) |
 | [Aula 2.7 P2](aula-2.7-parte-2/) | import static em Java e nomes de pacote | [assistir](https://youtu.be/jPVEfiGD_mk) |
+| [Aula 3.1 P1](aula-3.1-parte-1/) | Generics em Java: por que a lista precisa de tipo | [assistir](https://youtu.be/cHD41XfvFJ4) |
