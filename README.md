@@ -44,3 +44,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 2.7 P1](aula-2.7-parte-1/) | Import em Java: pacotes, asterisco e nomes iguais | [assistir](https://youtu.be/i9BdYFI6K9U) |
 | [Aula 2.7 P2](aula-2.7-parte-2/) | import static em Java e nomes de pacote | [assistir](https://youtu.be/jPVEfiGD_mk) |
 | [Aula 3.1 P1](aula-3.1-parte-1/) | Generics em Java: por que a lista precisa de tipo | [assistir](https://youtu.be/cHD41XfvFJ4) |
+| [Aula 3.1 P2](aula-3.1-parte-2/) | Classe genérica em Java: o T e o método genérico | [assistir](https://youtu.be/DoLveJp0AS0) |
