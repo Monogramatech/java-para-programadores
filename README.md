@@ -46,3 +46,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 3.1 P1](aula-3.1-parte-1/) | Generics em Java: por que a lista precisa de tipo | [assistir](https://youtu.be/cHD41XfvFJ4) |
 | [Aula 3.1 P2](aula-3.1-parte-2/) | Classe genérica em Java: o T e o método genérico | [assistir](https://youtu.be/DoLveJp0AS0) |
 | [Aula 3.2 P1](aula-3.2-parte-1/) | ArrayList ou LinkedList em Java: o que muda por dentro | [assistir](https://youtu.be/t71F7t5TjVw) |
+| [Aula 3.2 P2](aula-3.2-parte-2/) | Set em Java: HashSet, LinkedHashSet ou TreeSet? | [assistir](https://youtu.be/cGIpq9BPWu0) |
