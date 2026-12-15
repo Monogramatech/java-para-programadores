@@ -47,3 +47,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 3.1 P2](aula-3.1-parte-2/) | Classe genérica em Java: o T e o método genérico | [assistir](https://youtu.be/DoLveJp0AS0) |
 | [Aula 3.2 P1](aula-3.2-parte-1/) | ArrayList ou LinkedList em Java: o que muda por dentro | [assistir](https://youtu.be/t71F7t5TjVw) |
 | [Aula 3.2 P2](aula-3.2-parte-2/) | Set em Java: HashSet, LinkedHashSet ou TreeSet? | [assistir](https://youtu.be/cGIpq9BPWu0) |
+| [Aula 3.3 P1](aula-3.3-parte-1/) | Map em Java: put, get e a chave que devolve null | [assistir](https://youtu.be/uDhT_oUbIzA) |
