@@ -49,3 +49,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 3.2 P2](aula-3.2-parte-2/) | Set em Java: HashSet, LinkedHashSet ou TreeSet? | [assistir](https://youtu.be/cGIpq9BPWu0) |
 | [Aula 3.3 P1](aula-3.3-parte-1/) | Map em Java: put, get e a chave que devolve null | [assistir](https://youtu.be/uDhT_oUbIzA) |
 | [Aula 3.3 P2](aula-3.3-parte-2/) | HashMap, TreeMap ou LinkedHashMap em Java: qual usar? | [assistir](https://youtu.be/JJo2CbdmYGs) |
+| [Aula 3.4 P1](aula-3.4-parte-1/) | Iterator em Java: por que remover no for each quebra | [assistir](https://youtu.be/XcLVq4UWX6c) |
