@@ -1,6 +1,6 @@
 # Aula 1.5 P1: Arrays em Java: tamanho fixo, valores padrão e length
 
-Vídeo: https://youtu.be/ut4jvRHwJDo
+Vídeo: https://youtu.be/oR_fnli3cU8
 
 Os programas foram rodados com o JDK 25. Para rodar um arquivo: `java Nome.java`. Os arquivos `.py`, quando houver, são as comparações com o Python do vídeo (Python 3.11).
 

@@ -14,18 +14,18 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 0.3 P2](aula-0.3-parte-2/) | Maven para iniciantes: pom.xml, mvn compile e package | [assistir](https://youtu.be/Krs3i79Ys_w) |
 | [Aula 0.3 P3](aula-0.3-parte-3/) | Pacotes em Java: package, pastas e o nome completo | [assistir](https://youtu.be/95KtWXeL-ho) |
 | [Aula 1.1 P1](aula-1.1-parte-1/) | Tipagem estática em Java: o erro antes de rodar | [assistir](https://youtu.be/KxLxymn6Utw) |
-| [Aula 1.1 P2](aula-1.1-parte-2/) | Os 8 tipos primitivos do Java e o estouro do int | [assistir](https://youtu.be/fBCN_eDtREc) |
+| [Aula 1.1 P2](aula-1.1-parte-2/) | Os 8 tipos primitivos do Java e o estouro do int | [assistir](https://youtu.be/rg9Fy3LtKwM) |
 | [Aula 1.1 P3](aula-1.1-parte-3/) | var no Java: o tipo continua fixo | [assistir](https://youtu.be/MCVaox3sPPw) |
 | [Aula 1.2 P1](aula-1.2-parte-1/) | Operadores em Java: por que 7 / 2 dá 3 | [assistir](https://youtu.be/-z86RCqbNUc) |
-| [Aula 1.2 P2](aula-1.2-parte-2/) | Casting em Java: por que (int) 9.7 dá 9 | [assistir](https://youtu.be/m4ZCD35EcHg) |
-| [Aula 1.2 P3](aula-1.2-parte-3/) | Wrappers e autoboxing em Java: Integer, equals e null | [assistir](https://youtu.be/Z_RmFmAo0SU) |
-| [Aula 1.3 P1](aula-1.3-parte-1/) | if, operadores lógicos, curto-circuito e ternário | [assistir](https://youtu.be/7mpSd569Piw) |
-| [Aula 1.3 P2](aula-1.3-parte-2/) | switch em Java: fall through e switch expression | [assistir](https://youtu.be/QpuFBqXr79c) |
+| [Aula 1.2 P2](aula-1.2-parte-2/) | Casting em Java: por que (int) 9.7 dá 9 | [assistir](https://youtu.be/gFY9LFWdHvI) |
+| [Aula 1.2 P3](aula-1.2-parte-3/) | Wrappers e autoboxing em Java: Integer, equals e null | [assistir](https://youtu.be/oiFR_ajrCI8) |
+| [Aula 1.3 P1](aula-1.3-parte-1/) | if, operadores lógicos, curto-circuito e ternário | [assistir](https://youtu.be/3cd27y2K1VE) |
+| [Aula 1.3 P2](aula-1.3-parte-2/) | switch em Java: fall through e switch expression | [assistir](https://youtu.be/wCyZVvj5kr8) |
 | [Aula 1.4 P1](aula-1.4-parte-1/) | for, while e do-while em Java: o escopo do laço | [assistir](https://youtu.be/bqb8uP8oUL0) |
 | [Aula 1.4 P2](aula-1.4-parte-2/) | for-each em Java: arrays, listas e a cópia do laço | [assistir](https://youtu.be/DEeD2k-mweQ) |
-| [Aula 1.5 P1](aula-1.5-parte-1/) | Arrays em Java: tamanho fixo, valores padrão e length | [assistir](https://youtu.be/ut4jvRHwJDo) |
+| [Aula 1.5 P1](aula-1.5-parte-1/) | Arrays em Java: tamanho fixo, valores padrão e length | [assistir](https://youtu.be/oR_fnli3cU8) |
 | [Aula 1.5 P2](aula-1.5-parte-2/) | String em Java é imutável: toUpperCase e StringBuilder | [assistir](https://youtu.be/caMCWOWmu4o) |
-| [Aula 1.5 P3](aula-1.5-parte-3/) | String em Java: == ou equals? O String Pool explicado | [assistir](https://youtu.be/vEA61CIP1KQ) |
+| [Aula 1.5 P3](aula-1.5-parte-3/) | String em Java: == ou equals? O String Pool explicado | [assistir](https://youtu.be/t-2NU7b7_9M) |
 | [Aula 2.1 P1](aula-2.1-parte-1/) | Classe e objeto em Java: pilha, heap e referência | [assistir](https://youtu.be/UlCR_tcyHtc) |
 | [Aula 2.1 P2](aula-2.1-parte-2/) | Construtor e this em Java: por que o campo fica null | [assistir](https://youtu.be/deCcOqDlhJs) |
 | [Aula 2.1 P3](aula-2.1-parte-3/) | Métodos e static em Java: por que o main não compila | [assistir](https://youtu.be/9Fd3dDAZiX0) |
@@ -49,6 +49,6 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 3.2 P2](aula-3.2-parte-2/) | Set em Java: HashSet, LinkedHashSet ou TreeSet? | [assistir](https://youtu.be/cGIpq9BPWu0) |
 | [Aula 3.3 P1](aula-3.3-parte-1/) | Map em Java: put, get e a chave que devolve null | [assistir](https://youtu.be/uDhT_oUbIzA) |
 | [Aula 3.3 P2](aula-3.3-parte-2/) | HashMap, TreeMap ou LinkedHashMap em Java: qual usar? | [assistir](https://youtu.be/JJo2CbdmYGs) |
-| [Aula 3.4 P1](aula-3.4-parte-1/) | Iterator em Java: por que remover no for each quebra | [assistir](https://youtu.be/XcLVq4UWX6c) |
+| [Aula 3.4 P1](aula-3.4-parte-1/) | Iterator em Java: por que remover no for each quebra | [assistir](https://youtu.be/oTUO4orJJKM) |
 | [Aula 3.4 P2](aula-3.4-parte-2/) | Comparable em Java: por que não subtrair no compareTo | [assistir](https://youtu.be/9pWDJClmxYI) |
 | [Aula 3.4 P3](aula-3.4-parte-3/) | Comparator e lambda em Java: o reversed não compila | [assistir](https://youtu.be/zvi9HHNJCiE) |
