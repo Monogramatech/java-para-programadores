@@ -53,3 +53,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 3.4 P2](aula-3.4-parte-2/) | Comparable em Java: por que não subtrair no compareTo | [assistir](https://youtu.be/9pWDJClmxYI) |
 | [Aula 3.4 P3](aula-3.4-parte-3/) | Comparator e lambda em Java: o reversed não compila | [assistir](https://youtu.be/zvi9HHNJCiE) |
 | [Aula 3.5 P1](aula-3.5-parte-1/) | Collections em Java: max, min, reverse e binarySearch | [assistir](https://youtu.be/QXs1Fcvzk7g) |
+| [Aula 3.5 P2](aula-3.5-parte-2/) | unmodifiableList em Java: só de leitura, mas muda | [assistir](https://youtu.be/vNIiC3iGlAk) |
