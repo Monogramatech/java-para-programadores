@@ -1,6 +1,6 @@
 # Aula 2.7 P2: import static em Java e nomes de pacote
 
-Vídeo: https://youtu.be/jPVEfiGD_mk
+Vídeo: https://youtu.be/jY7799BVd4Y
 
 Os programas foram rodados com o JDK 25. Para rodar um arquivo: `java Nome.java`. Os arquivos `.py`, quando houver, são as comparações com o Python do vídeo (Python 3.11).
 
