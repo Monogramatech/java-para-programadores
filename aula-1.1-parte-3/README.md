@@ -1,6 +1,6 @@
 # Aula 1.1 P3: var no Java: o tipo continua fixo
 
-Vídeo: https://youtu.be/Hm25FpBe6oc
+Vídeo: https://youtu.be/ZBM_-Fwf0e0
 
 Os programas foram rodados com o JDK 25. Para rodar um arquivo: `java Nome.java`. Os arquivos `.py`, quando houver, são as comparações com o Python do vídeo (Python 3.11).
 

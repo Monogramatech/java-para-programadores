@@ -1,6 +1,6 @@
 # Aula 1.5 P2: String em Java é imutável: toUpperCase e StringBuilder
 
-Vídeo: https://youtu.be/WpBiWuTj19U
+Vídeo: https://youtu.be/ffLXqs6l_aY
 
 Os programas foram rodados com o JDK 25. Para rodar um arquivo: `java Nome.java`. Os arquivos `.py`, quando houver, são as comparações com o Python do vídeo (Python 3.11).
 

@@ -1,6 +1,6 @@
 # Aula 2.1 P3: Métodos e static em Java: por que o main não compila
 
-Vídeo: https://youtu.be/DimMMd_2WT8
+Vídeo: https://youtu.be/mJyBQ9sE6JQ
 
 Os programas foram rodados com o JDK 25. Para rodar um arquivo: `java Nome.java`. Os arquivos `.py`, quando houver, são as comparações com o Python do vídeo (Python 3.11).
 

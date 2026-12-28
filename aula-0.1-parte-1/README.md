@@ -1,6 +1,6 @@
 # Aula 0.1 P1: Como o Java funciona: javac, bytecode e JVM
 
-Vídeo: https://youtu.be/hEl1mAah8Hs
+Vídeo: https://youtu.be/Wi0dgjFsEFM
 
 Os programas foram rodados com o JDK 25. Para rodar um arquivo: `java Nome.java`. Os arquivos `.py`, quando houver, são as comparações com o Python do vídeo (Python 3.11).
 

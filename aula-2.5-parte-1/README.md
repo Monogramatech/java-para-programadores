@@ -1,6 +1,6 @@
 # Aula 2.5 P1: Métodos default e static em Java: código na interface
 
-Vídeo: https://youtu.be/0f0osBdp2s0
+Vídeo: https://youtu.be/1wIDJktz7rI
 
 Os programas foram rodados com o JDK 25. Para rodar um arquivo: `java Nome.java`. Os arquivos `.py`, quando houver, são as comparações com o Python do vídeo (Python 3.11).
 

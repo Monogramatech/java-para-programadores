@@ -1,6 +1,6 @@
 # Aula 0.2 P2: Java 25: void main() sem classe, args e java Main.java
 
-Vídeo: https://youtu.be/sXWZPgrqCd8
+Vídeo: https://youtu.be/joXVKZ0We3U
 
 Os programas foram rodados com o JDK 25. Para rodar um arquivo: `java Nome.java`. Os arquivos `.py`, quando houver, são as comparações com o Python do vídeo (Python 3.11).
 

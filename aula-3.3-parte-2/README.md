@@ -1,6 +1,6 @@
 # Aula 3.3 P2: HashMap, TreeMap ou LinkedHashMap em Java: qual usar?
 
-Vídeo: https://youtu.be/4mYWMFEh328
+Vídeo: https://youtu.be/e8SCG0-kEGE
 
 Os programas foram rodados com o JDK 25. Para rodar um arquivo: `java Nome.java`. Os arquivos `.py`, quando houver, são as comparações com o Python do vídeo (Python 3.11).
 
