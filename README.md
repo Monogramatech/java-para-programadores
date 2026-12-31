@@ -58,3 +58,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 4.1 P2](aula-4.1-parte-2/) | Checked e unchecked em Java: o que o compilador cobra | [assistir](https://youtu.be/8ZKUEX_1qxI) |
 | [Aula 4.2 P1](aula-4.2-parte-1/) | Exceção customizada em Java: throw e a sua classe | [assistir](https://youtu.be/gk9xHwltPAk) |
 | [Aula 4.2 P2](aula-4.2-parte-2/) | try-with-resources em Java: quem fecha o arquivo | [assistir](https://youtu.be/IWMCnD_zXjI) |
+| [Aula 4.3 P1](aula-4.3-parte-1/) | Catch vazio em Java: 3 boas práticas com exceções | [assistir](https://youtu.be/-ksl7nftLEA) |
