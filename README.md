@@ -60,3 +60,4 @@ Playlist: https://www.youtube.com/playlist?list=PLQQSQjH4mckw
 | [Aula 4.2 P2](aula-4.2-parte-2/) | try-with-resources em Java: quem fecha o arquivo | [assistir](https://youtu.be/IWMCnD_zXjI) |
 | [Aula 4.3 P1](aula-4.3-parte-1/) | Catch vazio em Java: 3 boas práticas com exceções | [assistir](https://youtu.be/-ksl7nftLEA) |
 | [Aula 5.1 P1](aula-5.1-parte-1/) | Acento errado em Java: bytes, charset e UTF-8 | [assistir](https://youtu.be/_M2F86WOFrw) |
+| [Aula 5.1 P2](aula-5.1-parte-2/) | Copiar arquivo em Java com buffer, e ler linha a linha | [assistir](https://youtu.be/ApL09JqMF0M) |
